@@ -17,7 +17,7 @@
 
 ## Milestone StoreCore 0.2 Beta 2 (0.1.0-beta.2)
 
-- [ ] Language support for German and Franch
+- [ ] Language support for German and French
 - [ ] Clicky tracking support
 - [ ] Cyrillic script for Russian, Bulgarian, etc.
 
