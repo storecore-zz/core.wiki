@@ -12,7 +12,7 @@
 ##### @package StoreCore\Security
 
 - [ ] Cross-Origin Resource Sharing (CORS)
-- [ ] Blowfish password encryption
+- [x] Blowfish and SHA-512 password encryption
 - [ ] IP blacklist
 - [ ] IP whitelist for administrators
 - [ ] Configurable `/admin/` HTTP directory
